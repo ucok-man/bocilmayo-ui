@@ -25,7 +25,7 @@ export default function GameCard({ game }: { game: Game }) {
 
   return (
     <motion.a
-      href={`/games/${game.id}`}
+      href={`/games/${game.id}/products`}
       variants={cardVariants}
       onHoverStart={() => setHovered(true)}
       onHoverEnd={() => setHovered(false)}

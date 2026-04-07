@@ -132,19 +132,6 @@ export default function WhyUsSection() {
                     Cari tau apa yang buat kamu harus top up game kamu di Bocil
                     Mayo.
                   </p>
-                  <div className="flex gap-1.5 pt-2">
-                    {[...Array(4)].map((_, i) => (
-                      <span
-                        key={i}
-                        className="block w-1.5 h-1.5 rounded-full"
-                        style={{ background: i === 0 ? "#ff7797" : undefined }}
-                      >
-                        {i > 0 && (
-                          <span className="block w-full h-full rounded-full bg-foreground/10" />
-                        )}
-                      </span>
-                    ))}
-                  </div>
                 </div>
 
                 {/* Right cards */}

@@ -22,7 +22,7 @@ import {
 } from "~/components/ui/sidebar";
 
 const navItems = [
-  { title: "Home", icon: HouseIcon, href: "/" },
+  { title: "Lobby", icon: HouseIcon, href: "/" },
   { title: "Semua Game", icon: GameControllerIcon, href: "/games" },
   { title: "Check Pesanan", icon: PackageIcon, href: "/orders" },
   { title: "Daftar Harga", icon: CurrencyDollarIcon, href: "/prices" },

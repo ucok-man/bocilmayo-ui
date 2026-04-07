@@ -11,23 +11,23 @@
 
 /* ── Light theme ── */
 :root {
-  --background: #f8f8fa;
+  --background: #fdf5f7;
   --foreground: #18181b;
-  --card: #ffffff;
+  --card: #fff8fa;
   --card-foreground: #18181b;
-  --popover: #ffffff;
+  --popover: #fff8fa;
   --popover-foreground: #18181b;
   --primary: #ff7797;
   --primary-foreground: #ffffff;
-  --secondary: #f1f1f5;
+  --secondary: #fce9ef;
   --secondary-foreground: #18181b;
-  --muted: #f1f1f5;
+  --muted: #fce9ef;
   --muted-foreground: #71717a;
   --accent: rgba(255, 119, 151, 0.1);
   --accent-foreground: #18181b;
   --destructive: #ef4444;
-  --border: #e4e4e7;
-  --input: #e4e4e7;
+  --border: #f5d6de;
+  --input: #f5d6de;
   --ring: #ff7797;
   --chart-1: #ff7797;
   --chart-2: #7c3aed;
@@ -35,13 +35,13 @@
   --chart-4: #f59e0b;
   --chart-5: #22c55e;
   --radius: 0.875rem;
-  --sidebar: #ffffff;
+  --sidebar: #fff0f4;
   --sidebar-foreground: #18181b;
   --sidebar-primary: #ff7797;
   --sidebar-primary-foreground: #ffffff;
   --sidebar-accent: rgba(255, 119, 151, 0.08);
   --sidebar-accent-foreground: #18181b;
-  --sidebar-border: #e4e4e7;
+  --sidebar-border: #f5d6de;
   --sidebar-ring: #ff7797;
 }
 
@@ -292,4 +292,9 @@
 }
 .dark ::-webkit-scrollbar-thumb:hover {
   background: rgba(255, 255, 255, 0.15);
+}
+
+/* ── Sidebar gradient (light mode only) ── */
+:root:not(.dark) [data-sidebar="sidebar"] {
+  background: linear-gradient(to bottom, #fff0f4 0%, #ffffff 100%);
 }
