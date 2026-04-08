@@ -58,7 +58,7 @@ export default function PopularGamesSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: i * 0.08 }}
-              className="group relative flex flex-col justify-end w-48 sm:w-72 h-54 rounded-2xl overflow-hidden select-none"
+              className="group relative flex flex-col justify-end w-48 sm:w-72 aspect-16/10 rounded-2xl overflow-hidden select-none"
             >
               {/* BG */}
               <img

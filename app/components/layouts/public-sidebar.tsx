@@ -1,10 +1,10 @@
 import {
-  CurrencyDollarIcon,
   DiscordLogoIcon,
   GameControllerIcon,
   HouseIcon,
   InstagramLogoIcon,
   PackageIcon,
+  QuestionIcon,
   TelegramLogoIcon,
 } from "@phosphor-icons/react";
 import { useLocation } from "react-router";
@@ -22,10 +22,10 @@ import {
 } from "~/components/ui/sidebar";
 
 const navItems = [
-  { title: "Lobby", icon: HouseIcon, href: "/" },
+  { title: "Home", icon: HouseIcon, href: "/" },
   { title: "Semua Game", icon: GameControllerIcon, href: "/games" },
   { title: "Check Pesanan", icon: PackageIcon, href: "/orders" },
-  { title: "Daftar Harga", icon: CurrencyDollarIcon, href: "/prices" },
+  { title: "FAQ", icon: QuestionIcon, href: "/faq" },
 ];
 
 const socialLinks = [
@@ -141,7 +141,7 @@ export default function PublicSidebar() {
         <SidebarSeparator className="opacity-10" />
 
         {/* Social */}
-        <div className="flex items-center gap-1.5 px-3 pt-1 group-data-[collapsible=icon]:px-0 group-data-[collapsible=icon]:justify-center">
+        <div className="flex items-center gap-1.5 px-3 pt-1 group-data-[collapsible=icon]:hidden">
           {socialLinks.map(({ icon: Icon, href, label }) => (
             <a
               key={label}

@@ -499,8 +499,8 @@ export default function GamePaymentsPage() {
                     boxShadow: `0 4px 20px ${game.accent}50`,
                   }}
                 >
-                  <CheckCircleIcon size={15} weight="fill" />
-                  Konfirmasi
+                  <CreditCardIcon size={15} weight="fill" />
+                  Pilih Pembayaran
                 </button>
               </div>
             </div>

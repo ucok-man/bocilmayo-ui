@@ -14,5 +14,6 @@ export default [
     route("/games/:gameId/payments", "./pages/game-payments.page.tsx"),
     route("/orders", "./pages/orders.page.tsx"),
     route("/orders/:orderId", "./pages/order-detail.page.tsx"),
+    route("/faq", "./pages/faq.page.tsx"),
   ]),
 ] satisfies RouteConfig;

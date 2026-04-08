@@ -569,7 +569,7 @@ export default function GameProductsPage() {
                   }}
                 >
                   <IdentificationCardIcon size={15} weight="fill" />
-                  Lanjut Isi Data Akun
+                  Beli Sekarang
                 </button>
               </div>
             </div>
